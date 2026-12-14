@@ -1,5 +1,14 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=170&section=header" alt="" width="100%" />
+</div>
+
 <h1 align="center">Hi 👋, I'm Krithick Narayanah D</h1>
-<h3 align="center">B.Tech IT Student at MIT, Anna University &nbsp;|&nbsp; Aspiring Software Engineer</h3>
+
+<p align="center">
+  <a href="https://portfolio-gamma-sable-28.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=640&lines=B.Tech+IT+Student+%40+MIT%2C+Anna+University;Aspiring+Software+Engineer;Building+Full-Stack+Web+Apps+%26+DSA;Learning+C%2B%2B%2C+Rust%2C+Python%2C+React;Open+to+Hackathons+%26+Web+Dev+Collabs" alt="Typing animation: B.Tech IT student, aspiring software engineer, full-stack web apps and DSA" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://portfolio-gamma-sable-28.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -13,9 +22,29 @@
   <img src="https://komarev.com/ghpvc/?username=krithikcodes1&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
+<p align="center"><sub>👇 Click a section below to expand or collapse it</sub></p>
+
 ---
 
-<h2 align="center">🚀 At a Glance</h2>
+<details open>
+<summary><h2>🙋 About Me</h2></summary>
+
+<br />
+
+I'm **Krithick Narayanah D**, a B.Tech Information Technology student at **MIT, Anna University**, working towards a career as a software engineer. Right now I'm building **full-stack web apps** and sharpening my problem-solving through **data structures and algorithms**.
+
+I'm currently learning **C++, Rust, Python, React and System Design**. I'd love to collaborate on **web development projects and hackathons**, and I'm looking for guidance on **backend architecture** and on getting started with **open source**.
+
+<!-- Add a personal line or two here: a goal, an interest outside coding, a fun fact. -->
+
+If you want to talk about **C++, Python, JavaScript, React, Oracle SQL or MongoDB**, feel free to reach out.
+
+</details>
+
+<details open>
+<summary><h2>🚀 At a Glance</h2></summary>
+
+<br />
 
 | | |
 |:--|:--|
@@ -27,19 +56,20 @@
 | 📫 **Reach me at** | [krithiknd15@gmail.com](mailto:krithiknd15@gmail.com) |
 | 👨‍💻 **Projects** | [portfolio-gamma-sable-28.vercel.app](https://portfolio-gamma-sable-28.vercel.app/) |
 
-<h3 align="center">📚 Currently Learning</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/C++-0e75b6?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Rust-0e75b6?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Python-0e75b6?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/React-0e75b6?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/System%20Design-0e75b6?style=flat-square" alt="System Design" />
+  <img src="https://img.shields.io/badge/Learning-C++-0e75b6?style=flat-square&logo=cplusplus&logoColor=white" alt="Learning C++" />
+  <img src="https://img.shields.io/badge/Learning-Rust-0e75b6?style=flat-square&logo=rust&logoColor=white" alt="Learning Rust" />
+  <img src="https://img.shields.io/badge/Learning-Python-0e75b6?style=flat-square&logo=python&logoColor=white" alt="Learning Python" />
+  <img src="https://img.shields.io/badge/Learning-React-0e75b6?style=flat-square&logo=react&logoColor=white" alt="Learning React" />
+  <img src="https://img.shields.io/badge/Learning-System%20Design-0e75b6?style=flat-square" alt="Learning System Design" />
 </p>
 
----
+</details>
 
-<h2 align="center">🛠️ Languages & Tools</h2>
+<details>
+<summary><h2>🛠️ Languages & Tools</h2></summary>
+
+<br />
 
 <table align="center">
   <tr>
@@ -82,9 +112,12 @@
   </tr>
 </table>
 
----
+</details>
 
-<h2 align="center">🏆 GitHub Trophies</h2>
+<details open>
+<summary><h2>📊 GitHub Stats</h2></summary>
+
+<br />
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
@@ -92,17 +125,34 @@
   </a>
 </p>
 
-<h2 align="center">📊 GitHub Stats</h2>
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=krithikcodes1&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=0e75b6&text_color=8b949e&icon_color=0e75b6" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=krithikcodes1&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=0e75b6&text_color=c9d1d9&icon_color=0e75b6">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=krithikcodes1&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=0e75b6&text_color=24292f&icon_color=0e75b6">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=krithikcodes1&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=0e75b6&text_color=8b949e&icon_color=0e75b6" alt="Top languages" />
+  </picture>
   &nbsp;
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=krithikcodes1&hide_border=true&background=00000000&ring=0e75b6&fire=0e75b6&currStreakNum=8b949e&currStreakLabel=0e75b6&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=8b949e" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=krithikcodes1&hide_border=true&background=00000000&ring=0e75b6&fire=0e75b6&currStreakNum=c9d1d9&currStreakLabel=0e75b6&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=8b949e">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=krithikcodes1&hide_border=true&background=00000000&ring=0e75b6&fire=0e75b6&currStreakNum=24292f&currStreakLabel=0e75b6&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=57606a">
+    <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=krithikcodes1&hide_border=true&background=00000000&ring=0e75b6&fire=0e75b6&currStreakNum=8b949e&currStreakLabel=0e75b6&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=8b949e" alt="GitHub streak" />
+  </picture>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=krithikcodes1&bg_color=0d1117&color=0e75b6&line=0e75b6&point=ffffff&area=true&area_color=0e75b6&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=krithikcodes1&bg_color=ffffff&color=0e75b6&line=0e75b6&point=24292f&area=true&area_color=0e75b6&hide_border=true">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=krithikcodes1&bg_color=ffffff&color=0e75b6&line=0e75b6&point=24292f&area=true&area_color=0e75b6&hide_border=true" alt="Contribution activity graph" width="95%" />
+  </picture>
+</p>
 
-<h2 align="center">🤝 Let's Connect</h2>
+</details>
+
+<details open>
+<summary><h2>🤝 Let's Connect</h2></summary>
+
+<br />
 
 <p align="center">
   Always up for web development projects and hackathons. Reach out any time!<br /><br />
@@ -112,3 +162,9 @@
   <a href="https://leetcode.com/krithik_01">LeetCode</a> &nbsp;•&nbsp;
   <a href="https://twitter.com/krithiknd">Twitter</a>
 </p>
+
+</details>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=120&section=footer" alt="" width="100%" />
+</div>
