@@ -1,8 +1,8 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:063b5c,50:0e75b6,100:38bdf8&height=200&section=header" alt="" width="100%" />
-</div>
-
-<h1 align="center">Hi 👋, I'm Krithick Narayanah D</h1>
+<p align="center">
+  <a href="https://portfolio-gamma-sable-28.vercel.app/">
+    <img src="./hero.svg" alt="Hi, I'm Krithick Narayanah D, B.Tech IT student at MIT, Anna University" width="100%" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://portfolio-gamma-sable-28.vercel.app/" title="Visit my portfolio">
@@ -27,10 +27,10 @@
 
 <p align="center"><sub>👇 Click a section below to expand or collapse it</sub></p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:063b5c,50:0e75b6,100:38bdf8&height=40&section=header" width="100%" alt="" />
 
 <details open>
-<summary><h2>🙋 About Me</h2></summary>
+<summary><h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="30" alt="" /> About Me</h2></summary>
 
 <br />
 
@@ -43,7 +43,7 @@ If you want to talk about **C++, Python, JavaScript, React, Oracle SQL or MongoD
 </details>
 
 <details open>
-<summary><h2>🚀 At a Glance</h2></summary>
+<summary><h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="30" alt="" /> At a Glance</h2></summary>
 
 <br />
 
@@ -58,17 +58,19 @@ If you want to talk about **C++, Python, JavaScript, React, Oracle SQL or MongoD
 | 👨‍💻 **Projects** | [portfolio-gamma-sable-28.vercel.app](https://portfolio-gamma-sable-28.vercel.app/) |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Learning-C%2B%2B-063b5c?style=flat-square&logo=cplusplus&logoColor=white" alt="Learning C++" title="Learning C++" />
-  <img src="https://img.shields.io/badge/Learning-Rust-0a5a8c?style=flat-square&logo=rust&logoColor=white" alt="Learning Rust" title="Learning Rust" />
-  <img src="https://img.shields.io/badge/Learning-Python-0e75b6?style=flat-square&logo=python&logoColor=white" alt="Learning Python" title="Learning Python" />
-  <img src="https://img.shields.io/badge/Learning-React-1488cc?style=flat-square&logo=react&logoColor=white" alt="Learning React" title="Learning React" />
-  <img src="https://img.shields.io/badge/Learning-System%20Design-1d9bd8?style=flat-square" alt="Learning System Design" title="Learning System Design" />
+  <img src="https://img.shields.io/badge/Learning-C%2B%2B-063b5c?style=flat-square&logo=cplusplus&logoColor=white" alt="Learning C++" />
+  <img src="https://img.shields.io/badge/Learning-Rust-0a5a8c?style=flat-square&logo=rust&logoColor=white" alt="Learning Rust" />
+  <img src="https://img.shields.io/badge/Learning-Python-0e75b6?style=flat-square&logo=python&logoColor=white" alt="Learning Python" />
+  <img src="https://img.shields.io/badge/Learning-React-1488cc?style=flat-square&logo=react&logoColor=white" alt="Learning React" />
+  <img src="https://img.shields.io/badge/Learning-System%20Design-1d9bd8?style=flat-square" alt="Learning System Design" />
 </p>
 
 </details>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:063b5c,50:0e75b6,100:38bdf8&height=40&section=header" width="100%" alt="" />
+
 <details>
-<summary><h2>🛠️ Languages & Tools</h2></summary>
+<summary><h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="30" alt="" /> Languages & Tools</h2></summary>
 
 <br />
 
@@ -115,8 +117,10 @@ If you want to talk about **C++, Python, JavaScript, React, Oracle SQL or MongoD
 
 </details>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:063b5c,50:0e75b6,100:38bdf8&height=40&section=header" width="100%" alt="" />
+
 <details open>
-<summary><h2>📊 GitHub Stats</h2></summary>
+<summary><h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4c8/512.gif" width="30" alt="" /> GitHub Stats</h2></summary>
 
 <br />
 
@@ -150,8 +154,10 @@ If you want to talk about **C++, Python, JavaScript, React, Oracle SQL or MongoD
 
 </details>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:063b5c,50:0e75b6,100:38bdf8&height=40&section=header" width="100%" alt="" />
+
 <details open>
-<summary><h2>🤝 Let's Connect</h2></summary>
+<summary><h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="30" alt="" /> Let's Connect</h2></summary>
 
 <br />
 
