@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://portfolio-gamma-sable-28.vercel.app/">
-    <img src="./hero.svg" alt="Hi, I'm Krithick Narayanah D, B.Tech IT student at MIT, Anna University" width="100%" />
+    <img src="./hero.svg?v=2" alt="Hi, I'm Krithick Narayanah D, B.Tech IT student at MIT, Anna University" width="100%" />
   </a>
 </p>
 
